@@ -1,0 +1,40 @@
+{
+  "schema": "toon-magic-card-forge/2",
+  "name": "Forge technical demo",
+  "back": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/qa-001/assets/4036275b59edae2ebe2744de658b5dcce740b6c3919ce3e6602c7381a82f57b8.png",
+  "cards": [
+    {
+      "name": "Forge QA - Commander",
+      "type_line": "Legendary Creature - Test",
+      "oracle_text": "Flying",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/qa-001/assets/3fe0766277a9aa4d2343b39b678aee6451407fce7106474b1feb01da802ba82f.png",
+      "zone": "commander",
+      "cmc": 4,
+      "qty": 1
+    },
+    {
+      "name": "Forge QA - Dormant",
+      "type_line": "Creature - Test",
+      "oracle_text": "Transform into Forge QA - Awakened.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/qa-001/assets/5bd8e9fe2d851bb861484fa681062bd3006abd920af6677796dff2c043534438.png",
+      "zone": "main",
+      "cmc": 3,
+      "qty": 2,
+      "alternate": {
+        "name": "Forge QA - Awakened",
+        "type_line": "Creature - Test",
+        "oracle_text": "Vigilance",
+        "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/qa-001/assets/6dc0f6c2711afb2ad5c3a10785b9b2fd14fa614e995e706a48640b853dd4cbcf.png"
+      }
+    },
+    {
+      "name": "Forge QA - Token",
+      "type_line": "Token Creature - Test",
+      "oracle_text": "1/1",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/qa-001/assets/90fc6021f7e3d91472505d5817e10b62072f4b581fa07adfca82920b9e7977a8.png",
+      "zone": "tokens",
+      "cmc": 0,
+      "qty": 1
+    }
+  ]
+}
