@@ -1,0 +1,331 @@
+{
+  "schema": "toon-magic-card-forge/2",
+  "name": "TWB — Pegasus’ Toon Kingdom (test)",
+  "back": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/c311ed89e30976f391b80b70504eb57d86970a4e15b337ec0cdb03e9c57b819e.png",
+  "cards": [
+    {
+      "name": "Toon Inkling",
+      "type_line": "Creature — Toon Ooze",
+      "oracle_text": "When this creature enters, scry 1.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/1462894eefd4c2b44cb499f51a92bb33be5553b266766503e553e8bcfa903611.png",
+      "zone": "main",
+      "cmc": 1,
+      "qty": 4
+    },
+    {
+      "name": "Toon Alley Cat",
+      "type_line": "Creature — Toon Cat Rogue",
+      "oracle_text": "Storyworld — As long as you control a permanent named Toon World, this creature has menace.\n\nWhen this creature dies, each opponent loses 1 life.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/8eb71ada37cec972e417aa89d9b18363bcca144a3776848cb882fa72e3190af3.png",
+      "zone": "main",
+      "cmc": 1,
+      "qty": 3
+    },
+    {
+      "name": "Toon Harpie Lady",
+      "type_line": "Creature — Toon Bird Warrior",
+      "oracle_text": "Flying\n\nStoryworld — When this creature enters, if you control a permanent named Toon World, tap up to one target creature an opponent controls.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/bb5c81389cd641fc645cad0514047293f6eb5c2cae663ab2c160c75de4eef6d5.png",
+      "zone": "main",
+      "cmc": 2,
+      "qty": 3
+    },
+    {
+      "name": "The Spirit in the Storybook",
+      "type_line": "Legendary Creature — Toon Treefolk Spirit",
+      "oracle_text": "This creature's name is Toon World.\n\nWhen this creature enters, look at the top four cards of your library. You may reveal a Toon card or a card named Toon World or Toon Kingdom from among them and put it into your hand. Put the rest on the bottom of your library in a random order.\n\nCartoon physics (If this creature would be destroyed, you may return it to its owner's hand instead.)",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/cc17062528534edd92eca4f8617cd0243bea2c9957890fb2011fa34607200afe.png",
+      "zone": "main",
+      "cmc": 2,
+      "qty": 3
+    },
+    {
+      "name": "Toon Relinquished",
+      "type_line": "Legendary Creature — Toon Eye Horror",
+      "oracle_text": "When Toon Relinquished enters, exile up to one target nontoken creature an opponent controls with mana value 3 or less until Toon Relinquished leaves the battlefield.\n\nToon Relinquished gets +X/+Y, where X is the total power of cards exiled with it and Y is their total toughness.\n\nStoryworld — As long as you control a permanent named Toon World, Toon Relinquished has ward {2}.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/fca49457f04f9e12cbec688ff39c5a65ff72303a708ab327909b8a3aa43297c1.png",
+      "zone": "main",
+      "cmc": 3,
+      "qty": 2
+    },
+    {
+      "name": "Toon Dark Magician",
+      "type_line": "Creature — Toon Wizard",
+      "oracle_text": "When this creature enters, return up to one target instant or sorcery card from your graveyard to your hand.\n\nStoryworld — Whenever you cast your first instant or sorcery spell each turn, if you control a permanent named Toon World, create a 1/1 blue Toon Illusion creature token.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/0a28f3ec497b5139622a9dd9f009485398d7607d47c8e3928837351d9eb42aeb.png",
+      "zone": "main",
+      "cmc": 4,
+      "qty": 2
+    },
+    {
+      "name": "The Moon Over Toon World",
+      "type_line": "Legendary Creature — Toon Elemental",
+      "oracle_text": "Flying\n\nStoryworld — As long as you control a permanent named Toon World, other Toons you control have haste.\n\nWhenever one or more Toons you control deal combat damage to a player, you may return target Toon card with mana value 2 or less from your graveyard to your hand. This ability triggers only once each turn.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/b84bc1159082a230c24597d434d2b4aac3ac949bfb10abe837278ed1aeae78b3.png",
+      "zone": "main",
+      "cmc": 4,
+      "qty": 1
+    },
+    {
+      "name": "Maximillion Pegasus, Toon Creator",
+      "type_line": "Legendary Creature — Human Wizard",
+      "oracle_text": "When Maximillion Pegasus enters, create a 1/1 blue Toon Illusion creature token.\n\nWhenever you cast your first Toon spell each turn, draw a card, then discard a card.\n\n{2}, {T}: Create a token that's a copy of target nontoken, nonlegendary creature an opponent controls, except it's a Toon in addition to its other types. It gains haste. Sacrifice it at the beginning of the next end step. Activate only as a sorcery and only if you control a permanent named Toon World.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/28794e1d5cb0f076f88fa96eb2a8be4d267e3dce1647a4f21ffcc9897d39edc5.png",
+      "zone": "main",
+      "cmc": 4,
+      "qty": 1
+    },
+    {
+      "name": "Blue-Eyes Toon Dragon",
+      "type_line": "Creature — Toon Dragon",
+      "oracle_text": "Flying, ward {2}\n\nStoryworld — Whenever this creature attacks, if you control a permanent named Toon World, return up to one target nonland permanent defending player controls to its owner's hand.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/6a7440f3231ade1262a9a45a2b3fa942484e517399e3c604421f0456910e6797.png",
+      "zone": "main",
+      "cmc": 6,
+      "qty": 1
+    },
+    {
+      "name": "Toon Black Rose Dragon",
+      "type_line": "Legendary Creature — Toon Plant Dragon",
+      "oracle_text": "Flying\n\nWhen Toon Black Rose Dragon enters, if you control a permanent named Toon World, it deals 3 damage to each other non-Toon creature. Otherwise, it deals 3 damage to each other creature.\n\nWhenever a nontoken creature an opponent controls dealt damage by Toon Black Rose Dragon this turn dies, create a 1/1 red Toon Plant creature token.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/b26c16c4c0352cc4d2ecc420f7db2d5dfc4cfa0ce4db9fc9820c52848d2bdbd3.png",
+      "zone": "main",
+      "cmc": 6,
+      "qty": 1
+    },
+    {
+      "name": "Red-Eyes Toon Dragon",
+      "type_line": "Creature — Toon Dragon",
+      "oracle_text": "Flying, haste\n\nStoryworld — Whenever this creature deals combat damage to a player, if you control a permanent named Toon World, you may cast a Toon spell with mana value 2 or less from your hand without paying its mana cost.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/5083458e72b2fed3eef9c3a285dc9a02e62c9b320a03761891e4d5ed9b0ded51.png",
+      "zone": "main",
+      "cmc": 5,
+      "qty": 1
+    },
+    {
+      "name": "Toon World",
+      "type_line": "Legendary Enchantment",
+      "oracle_text": "At the beginning of combat on your turn, up to one target Toon you control with power 2 or less can't be blocked this turn.\n\nWhenever one or more Toons you control deal combat damage to a player, draw a card. This ability triggers only once each turn.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/89b434a409ded97255e2ce6332b50359640d52ab5a41e7c1f73cb3015392dc37.png",
+      "zone": "main",
+      "cmc": 3,
+      "qty": 2
+    },
+    {
+      "name": "Toon Kingdom",
+      "type_line": "Legendary Enchantment",
+      "oracle_text": "This permanent's name is Toon World.\n\nToons you control have ward {2}.\n\nWhenever one or more Toons you control attack, you may exile the top card of your library face down. If you do, put a +1/+1 counter on one of those creatures.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/c54eabab1db33fc88651b43219f9c45cdccf2a1e97865423696fc7a5bb1e2f6d.png",
+      "zone": "main",
+      "cmc": 4,
+      "qty": 1
+    },
+    {
+      "name": "Toon Portal",
+      "type_line": "Artifact",
+      "oracle_text": "{T}: Add one mana of any color. Spend this mana only to cast a Toon spell or a spell named Toon World or Toon Kingdom.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/6c16ae2d4c52a0f26554c4693094741cb68aba634e67cbc830be7ddc5d3f8421.png",
+      "zone": "main",
+      "cmc": 2,
+      "qty": 1
+    },
+    {
+      "name": "Toon Millennium Eye",
+      "type_line": "Legendary Artifact",
+      "oracle_text": "Whenever one or more Toons you control deal combat damage to a player, surveil 1. This ability triggers only once each turn.\n\n{1}, {T}: Target opponent reveals their hand. You may copy an instant or sorcery card with mana value 3 or less in their hand. You may cast the copy. Mana of any type can be spent to cast that spell. Activate only as a sorcery.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/23dcbd0415400a591826bef9005c96b2ca28d7603f26cc630d29dbd2dbc3c056.png",
+      "zone": "main",
+      "cmc": 4,
+      "qty": 1
+    },
+    {
+      "name": "Toon Comic Escape",
+      "type_line": "Instant",
+      "oracle_text": "Return target creature you control to its owner's hand. If it was a Toon, draw a card.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/fe690a627043d45916e688c4a6c615c76b5484468307e765cfbbedf59d762c5a.png",
+      "zone": "main",
+      "cmc": 1,
+      "qty": 2
+    },
+    {
+      "name": "Toon Terror",
+      "type_line": "Instant",
+      "oracle_text": "Destroy target creature with mana value 3 or less. If that creature was a Toon, its controller loses 1 life.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/30d261b502191331a226fa446ed805567ceb009547f0c590d8cfffba1f745e16.png",
+      "zone": "main",
+      "cmc": 2,
+      "qty": 2
+    },
+    {
+      "name": "Toon Slapstick",
+      "type_line": "Instant",
+      "oracle_text": "Toon Slapstick deals 3 damage to any target if you control a permanent named Toon World. Otherwise, it deals 2 damage to that target.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/617b05862fda2df95b3711bafdd0cb4cda06edd5fff6b1b94ce6c70ce3d1b6c4.png",
+      "zone": "main",
+      "cmc": 2,
+      "qty": 1
+    },
+    {
+      "name": "Toon Table of Contents",
+      "type_line": "Sorcery",
+      "oracle_text": "Search your library for a card named Toon World, Toon Kingdom, or The Spirit in the Storybook, reveal it, put it into your hand, then shuffle.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/e4ac3a18bfc3433b67145ecea6b5b926d5ae8d1dc093317a2700ec6ff9f441c7.png",
+      "zone": "main",
+      "cmc": 2,
+      "qty": 2
+    },
+    {
+      "name": "Toon Fusion",
+      "type_line": "Sorcery",
+      "oracle_text": "As an additional cost to cast this spell, sacrifice two nontoken Toons.\n\nSearch your library for a Toon creature card with mana value 6 or less, put it onto the battlefield, then shuffle.\n\nIf you control a permanent named Toon World, that creature gains ward {2} until your next turn.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/98fabd38e1612012b4a900dc3780dfcf51995d2240fb2c22fa72648fee26aa5a.png",
+      "zone": "main",
+      "cmc": 3,
+      "qty": 2
+    },
+    {
+      "name": "Toon Cemetery",
+      "type_line": "Land",
+      "oracle_text": "This land enters tapped.\n\n{T}: Add {U} or {B}.\n\n{3}, {T}, Sacrifice this land: Return target Toon creature card with mana value 2 or less from your graveyard to your hand. Activate only as a sorcery.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/aeebd92769cbf6df5438e08ebcd02263b310deed498357db3b1d07d3c9ee5a41.png",
+      "zone": "main",
+      "cmc": 0,
+      "qty": 3
+    },
+    {
+      "name": "Toon Crossroads",
+      "type_line": "Land",
+      "oracle_text": "{T}: Add {C}.\n\n{T}: Add one mana of any color. Spend this mana only to cast a Toon spell.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/1dc42ee096f072c360d3dcc9ac4630c2e8a1721dec08f9e8d1bff7813754642d.png",
+      "zone": "main",
+      "cmc": 0,
+      "qty": 2
+    },
+    {
+      "name": "Toon Ink Lagoon",
+      "type_line": "Land",
+      "oracle_text": "This land enters tapped.\n\n{T}: Add {U} or {R}.\n\nWhen this land enters, if you control a permanent named Toon World, scry 1.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/fd2471065ed0139dc7c6beb87c6962e0a13bf342133f51b3251f8ba3f019f2b6.png",
+      "zone": "main",
+      "cmc": 0,
+      "qty": 2
+    },
+    {
+      "name": "Toon Volcano",
+      "type_line": "Land",
+      "oracle_text": "This land enters tapped.\n\n{T}: Add {B} or {R}.\n\n{2}, {T}, Sacrifice this land: Toon Volcano deals 2 damage to any target. Activate only as a sorcery.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/66e41aa9ab1b7deb239697efcd64d9864312509212aef7c60c131e888611abfa.png",
+      "zone": "main",
+      "cmc": 0,
+      "qty": 2
+    },
+    {
+      "name": "Island",
+      "type_line": "Basic Land — Island",
+      "oracle_text": "({T}: Add {U}.)",
+      "face": "https://wsrv.nl/?url=cards.scryfall.io/normal/front/1/3/1335d293-3dd2-4f13-bd2c-22181f4528ee.jpg",
+      "zone": "main",
+      "cmc": 0,
+      "qty": 8
+    },
+    {
+      "name": "Swamp",
+      "type_line": "Basic Land — Swamp",
+      "oracle_text": "({T}: Add {B}.)",
+      "face": "https://wsrv.nl/?url=cards.scryfall.io/normal/front/b/2/b233b117-9369-45c1-80c5-cc857386b6be.jpg",
+      "zone": "main",
+      "cmc": 0,
+      "qty": 4
+    },
+    {
+      "name": "Mountain",
+      "type_line": "Basic Land — Mountain",
+      "oracle_text": "({T}: Add {R}.)",
+      "face": "https://wsrv.nl/?url=cards.scryfall.io/normal/front/8/5/85177bd7-6c50-48da-b692-ae5fe7bd357c.jpg",
+      "zone": "main",
+      "cmc": 0,
+      "qty": 3
+    },
+    {
+      "name": "Toon Illusion Token",
+      "type_line": "Creature — Toon Illusion",
+      "oracle_text": "",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/4182ecc1c64b91181a3e316dd9d0037a2c977ba326475a4501778ab1d41d9d22.png",
+      "zone": "tokens",
+      "cmc": 0,
+      "qty": 1
+    },
+    {
+      "name": "Toon Ooze Token",
+      "type_line": "Creature — Toon Ooze",
+      "oracle_text": "",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/8b0173512771b70b444d144849ed9f0f0b698feec318a74a2a16dfbe72299b79.png",
+      "zone": "tokens",
+      "cmc": 0,
+      "qty": 1
+    },
+    {
+      "name": "Toon Plant Token",
+      "type_line": "Creature — Toon Plant",
+      "oracle_text": "",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/776d16ec6abdbfea8fbb6c666e564b7b071bf28aa034f96a8168129217557fd6.png",
+      "zone": "tokens",
+      "cmc": 0,
+      "qty": 1
+    },
+    {
+      "name": "Toon Soldier Token",
+      "type_line": "Creature — Toon Soldier",
+      "oracle_text": "",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/1bd77ee2bf4ff3827d98c449e4272cc0740149b79f9b4af39eaba379e68fdc95.png",
+      "zone": "tokens",
+      "cmc": 0,
+      "qty": 1
+    },
+    {
+      "name": "Toon Spirit Token",
+      "type_line": "Creature — Toon Spirit",
+      "oracle_text": "",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/01318dd4d9a4a92645de08878dcfd48f72a81ff30728397dd5863bbdf775b85c.png",
+      "zone": "tokens",
+      "cmc": 0,
+      "qty": 1
+    },
+    {
+      "name": "Toon Beast Token",
+      "type_line": "Creature — Toon Beast",
+      "oracle_text": "",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/0e3adec2e2ffb83d51f130d687db1d99f16954a6b7062443a4a3cd62a0294bab.png",
+      "zone": "tokens",
+      "cmc": 0,
+      "qty": 1
+    },
+    {
+      "name": "Treasure Token",
+      "type_line": "Artifact — Treasure",
+      "oracle_text": "{T}, Sacrifice this artifact: Add one mana of any color.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/5f2c2df01f5f14c5482fb9896983f398f6a00747c487d468499088c76e6623bc.png",
+      "zone": "tokens",
+      "cmc": 0,
+      "qty": 1
+    },
+    {
+      "name": "Pegasus, Master of the Storybook Emblem",
+      "type_line": "Emblem",
+      "oracle_text": "Whenever you cast your first Toon spell each turn, copy it. (A copy of a permanent spell becomes a token.)",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/46aed33f1313d7b968cc83fa66d97e399ad28a76c0f132c8c754a97d2cb2352d.png",
+      "zone": "tokens",
+      "cmc": 0,
+      "qty": 1
+    },
+    {
+      "name": "The Illustrator, Architect of Toons Emblem",
+      "type_line": "Emblem",
+      "oracle_text": "At the beginning of combat on your turn, Toons you control get +2/+2 and gain trample until end of turn.",
+      "face": "https://raw.githubusercontent.com/Gam3B0y/toon-magic-card-forge/main/releases/twb-pegasus-toon-kingdom-test-v2/assets/dbdaa677bf956d8ed287a2b72dc04c075d477a7f7a7f2b6eb67220f48fb8667b.png",
+      "zone": "tokens",
+      "cmc": 0,
+      "qty": 1
+    }
+  ]
+}
